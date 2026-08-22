@@ -8,7 +8,7 @@ Currently a 3rd year undergraduate at Jalpaiguri Government Engineering College 
 ## 🚀 About Me
 
 - 🔭 Passionate about **Backend Development**, **DevOps**, and all things **Cloud**.
-- 💻 Skilled in **C++**, **Python**, **JavaScript**, **Flask**, **Databases**, and Data Structures & Algorithms.
+- 💻 Skilled in **C++**, **Python**, **JavaScript**, **Django**,**DRF**, **Databases**, and Data Structures & Algorithms.
 - 🌱 Always learning and building new things—love to turn ideas into code!
 
 ---
