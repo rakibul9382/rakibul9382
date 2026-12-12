@@ -6,7 +6,10 @@
 B.Tech in Computer Science & Engineering @ **Jalpaiguri Government Engineering College** (`2023–2027`)
 
 [![GitHub](https://img.shields.io/badge/GitHub-rakibul9382-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rakibul9382)
+[![LeetCode](https://img.shields.io/badge/LeetCode-rakibul__9623-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/rakibul_9623/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-skrakibuliladw-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/skrakibuliladw)
 [![Codeforces](https://img.shields.io/badge/Codeforces-rakibul__9623-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/rakibul_9623)
+
 [![Status](https://img.shields.io/badge/Open%20to-Backend%20Internships%20%26%202027%20SDE%20Roles-2EA043?style=flat-square)]()
 
 </div>
@@ -47,11 +50,10 @@ I design and ship **production-ready Python backends** with a focus on data inte
 
 ---
 
-### Credentials & Problem Solving
+### Problem Solving
 
-- **Competitive Programming & DSA:** Active on [Codeforces (`rakibul_9623`)](https://codeforces.com/profile/rakibul_9623), LeetCode, and GeeksforGeeks — focusing on graphs, dynamic programming, sliding window, and analytical SQL (CTEs & window functions).
-- **AlgoUniversity Tech Fellowship (ATF):** Qualified screening and Stage-1 assessments.
-- **Certifications:** 12-week **Cloud Computing** certification (SWAYAM-NPTEL) · **ISC2 Candidate** (Certified in Cybersecurity).
+- **Algorithms & Data Structures:** Practicing C++ and Python problem solving on [LeetCode (`rakibul_9623`)](https://leetcode.com/u/rakibul_9623/), [GeeksforGeeks (`skrakibuliladw`)](https://www.geeksforgeeks.org/profile/skrakibuliladw), and [Codeforces (`rakibul_9623`)](https://codeforces.com/profile/rakibul_9623) — covering graphs, union-find, sliding window, monotonic stacks, greedy algorithms, and dynamic programming.
+- **Analytical SQL:** Writing complex MySQL & PostgreSQL queries using CTEs, window functions (`LAG`, `FIRST_VALUE`, `LAST_VALUE`, `NTILE`), and moving-window aggregations.
 
 ---
 
